@@ -1,0 +1,6 @@
+{
+  "name": "Escala CQ",
+  "description": "Visualizador de escala de trabalho para os colaboradores com consulta de turnos, folgas e estatísticas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
